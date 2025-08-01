@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Job Listings</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1>Welcome to Job Finder</h1>
+      <p>Your gateway to new opportunities</p>
+    </div>
+
+    <!-- Profile Photo Upload -->
+    <div class="upload-section">
+      <h3>Upload Your Profile Photo</h3>
+      <form method="POST" action="/auth/upload-photo" enctype="multipart/form-data">
+        <input type="file" name="photo" accept="image/*" required />
+        <button type="submit">Upload</button>
+      </form>
+    </div>
+
+    <!-- Job Listings -->
+    <div class="jobs-section">
+      <h2>Available Jobs</h2>
+      <ul class="job-list">
+        <li>
+          <h4>💼 Frontend Developer</h4>
+          <p>Location: Lagos — HTML, CSS, React</p>
+          <button>Apply</button>
+        </li>
+        <li>
+          <h4>💼 Backend Developer</h4>
+          <p>Location: Remote — Node.js, MongoDB, Express</p>
+          <button>Apply</button>
+        </li>
+        <li>
+          <h4>💼 UI/UX Designer</h4>
+          <p>Location: Abuja — Figma, Adobe XD</p>
+          <button>Apply</button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

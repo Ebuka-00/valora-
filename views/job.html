@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard - Valoura</title>
+  <link rel="stylesheet" href="/style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+  <header class="dashboard-header">
+    <h2>Welcome, {{firstname}} 👋</h2>
+    <div class="profile-area" onclick="toggleProfileDropdown()">
+      <img src="/uploads/{{photo}}" alt="Profile" class="profile-photo" />
+    </div>
+    <div class="profile-dropdown hidden" id="profileDropdown">
+      <p><strong>{{firstname}} {{lastname}}</strong></p>
+      <p>{{email}}</p>
+      <a href="/auth/logout">Logout</a>
+    </div>
+  </header>
+
+  <section class="jobs-section">
+    <h3>Available Jobs</h3>
+    <ul class="job-list">
+      <li>
+        <h4>Frontend Developer</h4>
+        <p>Location: Remote | Experience: 2+ years</p>
+        <button>Apply</button>
+      </li>
+      <li>
+        <h4>Backend Node.js Engineer</h4>
+        <p>Location: Lagos or Remote | Experience: 3+ years</p>
+        <button>Apply</button>
+      </li>
+      <li>
+        <h4>UI/UX Designer</h4>
+        <p>Location: Hybrid | Experience: 1+ year</p>
+        <button>Apply</button>
+      </li>
+    </ul>
+  </section>
+
+  <script>
+    function toggleProfileDropdown() {
+      document.getElementById("profileDropdown").classList.toggle("hidden");
+    }
+  </script>
+</body>
+</html>

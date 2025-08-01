@@ -1,0 +1,382 @@
+/* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f9ff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* === HEADER === */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  flex-wrap: wrap;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-container img {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.valoura-logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #0a4e8a;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.nav-links a:first-child {
+  border: 2px solid #0a4e8a;
+  color: #0a4e8a;
+}
+
+.nav-links a:first-child:hover {
+  background-color: #e0f0ff;
+}
+
+.nav-links a:last-child {
+  background-color: #0a4e8a;
+  color: white;
+  border: 2px solid #0a4e8a;
+}
+
+.nav-links a:last-child:hover {
+  background-color: #083f6b;
+}
+
+/* === TOGGLE CONTROLS === */
+.toggle-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-left: auto;
+}
+
+.toggle-controls label {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #0a4e8a;
+}
+
+.toggle-controls select {
+  padding: 6px;
+  border-radius: 4px;
+}
+
+/* === HERO SECTION === */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 50px;
+  background-color: #ffffff;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 45px;
+  color: #0a4e8a;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.hero-buttons a {
+  display: inline-block;
+  margin-right: 15px;
+  padding: 12px 24px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background-color: #0a4e8a;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #083f6b;
+}
+
+.btn-secondary {
+  border: 2px solid #0a4e8a;
+  color: #0a4e8a;
+  background-color: transparent;
+}
+
+.btn-secondary:hover {
+  background-color: #e0f0ff;
+}
+
+.hero-image img {
+  width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* === AUTH FORMS (LOGIN/SIGNUP) === */
+.auth-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.auth-container h2 {
+  text-align: center;
+  color: #0a4e8a;
+  margin-bottom: 20px;
+}
+
+.auth-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.auth-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #0a4e8a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.auth-container button:hover {
+  background-color: #083f6b;
+}
+
+.auth-container a {
+  font-size: 14px;
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+  color: #0a4e8a;
+}
+
+/* === JOB LIST === */
+.jobs-section {
+  padding: 40px;
+}
+
+.jobs-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #0a4e8a;
+}
+
+.job-list {
+  list-style: none;
+  padding: 0;
+}
+
+.job-list li {
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 8px;
+  background: white;
+  transition: 0.3s;
+}
+
+.job-list li:hover {
+  border-color: #0a4e8a;
+  background-color: #f0f7ff;
+}
+
+.job-list h4 {
+  color: #0a4e8a;
+  margin-bottom: 5px;
+}
+
+.job-list button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #0a4e8a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.job-list button:hover {
+  background-color: #083f6b;
+}
+
+/* === FOOTER === */
+footer {
+  background-color: #0a4e8a;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+footer a {
+  color: white;
+  text-decoration: underline;
+  margin: 0 10px;
+}
+
+/* === FEATURES SECTION === */
+.features {
+  padding: 50px;
+  background-color: #f4f9ff;
+  text-align: center;
+}
+
+.features h2 {
+  color: #0a4e8a;
+  margin-bottom: 20px;
+}
+
+.features ul {
+  list-style: none;
+  padding: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.features ul li {
+  margin-bottom: 10px;
+}
+
+/* === TESTIMONIALS === */
+.testimonials {
+  padding: 50px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.testimonials h2 {
+  color: #0a4e8a;
+  margin-bottom: 15px;
+}
+
+.testimonials blockquote {
+  font-style: italic;
+  font-size: 18px;
+}
+
+/* === PARTNERS === */
+.partners {
+  padding: 30px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.partners img {
+  width: 60px;
+  margin: 0 15px;
+}
+
+/* === DARK MODE === */
+body.dark-mode {
+  background-color: #121212;
+  color: #f4f4f4;
+}
+
+body.dark-mode header,
+body.dark-mode footer,
+body.dark-mode .auth-container,
+body.dark-mode .jobs-section,
+body.dark-mode .upload-section,
+body.dark-mode .features,
+body.dark-mode .testimonials,
+body.dark-mode .partners {
+  background-color: #1e1e1e;
+  color: #f4f4f4;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode button,
+body.dark-mode .job-list li {
+  background-color: #2a2a2a;
+  color: #f4f4f4;
+  border: 1px solid #444;
+}
+
+body.dark-mode .job-list li:hover {
+  background-color: #333;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .hero-image img {
+    width: 100%;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .nav-links {
+    align-self: flex-end;
+  }
+
+  .toggle-controls {
+    margin-top: 10px;
+    align-self: flex-end;
+  }
+}

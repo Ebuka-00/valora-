@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company": "TechSoft",
+    "description": "Develop user interfaces with React."
+  },
+  {
+    "id": 2,
+    "title": "Backend Developer",
+    "company": "CodeHouse",
+    "description": "Build server APIs using Node.js."
+  }
+]

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login - Valoura</title>
+  <link rel="stylesheet" href="/style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+  <div class="auth-container">
+    <h2>Login to Valoura</h2>
+
+    <!-- Email/Password Login -->
+    <form method="POST" action="/auth/login">
+      <input type="email" name="email" placeholder="Email" required />
+      <input type="password" name="password" placeholder="Password" required />
+      <button type="submit">Login</button>
+      <p><a href="#" onclick="toggleOtp(); return false;">Forgot Password? Use OTP</a></p>
+    </form>
+
+    <!-- OTP Section -->
+    <form id="otpForm" method="POST" action="/auth/verify-otp" style="display: none;">
+      <input type="text" name="phone" placeholder="Phone Number" required />
+      <button type="submit" formaction="/auth/send-otp">Send OTP</button>
+
+      <input type="text" name="otp" placeholder="Enter OTP" required />
+      <button type="submit">Verify OTP</button>
+    </form>
+
+    <p>Don't have an account? <a href="/auth/signup">Sign up</a></p>
+  </div>
+
+  <script>
+    function toggleOtp() {
+      document.getElementById("otpForm").style.display = "block";
+    }
+  </script>
+</body>
+</html>
